@@ -70,3 +70,6 @@ USDの各AttributeにはVectorの値がローカル座標で入っているが�
 
 このワールド座標系への変換を指定したAttributeに対して行うHDA。
 
+## Edge SSAA
+EdgeDetectをかけた後、線の太さをSSAA付きで調整するためのノード
+
