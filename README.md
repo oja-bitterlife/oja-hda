@@ -44,8 +44,8 @@ MatXでオレオレスペキュラ計算
 
 <img src="assets/leaf_creator.PNG" width="480px">
 
-## XPBDAnimeHair
-髪の毛用のCurveをXPBDベースで動かす。
+## PBDAnimeHair/XPBDAnimeHair
+髪の毛用のCurveをPBD/XPBDベースで動かす。
 
 f@curveuとf@pinの設定が事前に必要で、入力されたRESTポーズをGravityとして適用するので揺れながらRESTポーズに収束していく。
 
