@@ -49,7 +49,9 @@ MatXでオレオレスペキュラ計算
 
 f@curveuとf@pinの設定が事前に必要で、入力されたRESTポーズをGravityとして適用するので揺れながらRESTポーズに収束していく。
 
-p@fixed_pos/p@force(wはウェイト)ポイントアトリビュートで当たり判定後座標や追加Forceを設定できる。
+その他の設定
+- p@fixed_pos: 当たり判定後の座標。w = 寄せるウェイト(0〜1)
+- p@force: 加速度 [m/s²]。w = 強さのウェイト（v@force なら w=1 扱い）
 
 <img src="assets/pbdanimehair.png" width="480px">
 
