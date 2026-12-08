@@ -47,7 +47,7 @@ MatXでオレオレスペキュラ計算
 ## PBDAnimeHair/XPBDAnimeHair
 髪の毛用のCurveをPBD/XPBDベースで動かす。
 
-f@curveuとf@pinの設定が事前に必要で、入力されたRESTポーズをGravityとして適用するので揺れながらRESTポーズに収束していく。
+f@pinとf@[drag|radius|pscale|curveu]のいずれかの設定が事前に必要で、入力されたRESTポーズをGravityとして適用するので揺れながらRESTポーズに収束していく。
 
 その他の設定
 - p@fixed_pos: 当たり判定後の座標。w = 寄せるウェイト(0〜1)
